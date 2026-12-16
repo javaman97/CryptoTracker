@@ -24,7 +24,8 @@ A modern Android application to track real-time cryptocurrency prices using the 
 ## 📸 Screenshots
 | Main Screen | Loading State | Error State |
 | :---: | :---: | :---: |
-| ![Main Screen](https://via.placeholder.com/200x400?text=Main+Screen) | ![Loading](https://via.placeholder.com/200x400?text=Loading+State) | ![Error](https://via.placeholder.com/200x400?text=Error+State) |
+| ![Main Screen](<img width="300" height="360" alt="image" src="https://github.com/user-attachments/assets/7d63e22d-83d1-4b8b-b6e4-c7512b759559" />
+) | ![Loading](https://via.placeholder.com/200x400?text=Loading+State) | ![Error](https://via.placeholder.com/200x400?text=Error+State) |
 *(Replace these placeholders with actual screenshots from the `screenshots/` folder)*
 
 ## 🏗 Project Structure
